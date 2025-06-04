@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+runs/
+datasets/
+*.pt
+firmware/robotic_hand/secrets.h
